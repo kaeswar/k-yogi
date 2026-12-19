@@ -72,3 +72,7 @@ K-Yogi is free. If it helps your practice and you'd like to support it, you can 
 Scan the QR code with any UPI app (GPay, PhonePe, Paytm, BHIM), or use **Support K-Yogi** at the bottom of the app's home screen.
 
 Feedback and suggestions are welcome through [Issues](../../issues).
+
+## License
+
+K-Yogi is open source under the [MIT License](LICENSE). This covers everything in this repository: the code and the audio, including the recorded voice guidance, binaural background and bell.
