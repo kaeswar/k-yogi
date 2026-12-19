@@ -57,19 +57,10 @@ data class SessionPlan(
     companion object {
         private const val MINUTE = 60_000L
 
-        val breathPresets = listOf(
+        val presets = listOf(
             SessionPlan("p25", "25 minutes", 25, 10, builtIn = true),
             SessionPlan("p45", "45 minutes", 45, 15, builtIn = true),
         )
-
-        val mantraPresets = listOf(
-            SessionPlan(
-                "m_sample", "Sample mantra (placeholder)", 25, builtIn = true,
-                practice = Practice.Mantra, track = Sound.Res(R.raw.mantra_sample),
-            ),
-        )
-
-        val presets = breathPresets + mantraPresets
 
         fun newId() = "c${System.currentTimeMillis()}"
     }

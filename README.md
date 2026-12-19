@@ -33,7 +33,7 @@ Press start, close your eyes, and let K-Yogi silence your phone, guide you with 
 
 ## Install
 
-1. Download **K-Yogi-public-1.0.apk** from the [Releases](../../releases) page onto your Android phone (Android 10 or newer).
+1. Download the latest **K-Yogi-public APK** from the [Releases](../../releases) page onto your Android phone (Android 10 or newer).
 2. Open it. If Android asks, allow installing apps from that source.
 3. If Play Protect warns that the app is unknown, choose **Install anyway**. K-Yogi is not on the Play Store yet.
 4. On first launch, allow notifications and tap **Allow access** so K-Yogi can switch on Do Not Disturb during sessions.
